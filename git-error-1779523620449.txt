@@ -1,0 +1,7 @@
+> git push -u origin main
+kex_exchange_identification: read: Software caused connection abort
+banner exchange: Connection to 20.205.243.166 port 22: Software caused connection abort
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
